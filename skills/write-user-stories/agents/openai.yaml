@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write User Stories"
+  short_description: "Turn product ideas into testable user stories"
+  default_prompt: "Use $write-user-stories to turn this web app idea into a user journey, thin MVP slices, user stories, and observable acceptance examples."
