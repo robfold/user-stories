@@ -59,6 +59,12 @@ $write-user-stories 다음 제품 아이디어를 사용자 여정, 얇은 MVP �
 테스트 가능한 사용자 스토리, 인수 예시, 명시적인 미확정 사항으로 바꿔줘: ...
 ```
 
+## 시험
+
+```sh
+python3 -m unittest discover -s tests
+```
+
 ## 선택 가능한 다음 단계: Painless Spec
 
 스토리 맵과 릴리스 슬라이스를 이해한 뒤 더 충실한 기능 명세가 필요하다면

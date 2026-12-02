@@ -59,6 +59,12 @@ $write-user-stories Turn this product idea into a journey, a thin MVP slice,
 testable user stories, acceptance examples, and explicit unknowns: ...
 ```
 
+## Testing
+
+```sh
+python3 -m unittest discover -s tests
+```
+
 ## Optional next step: Painless Spec
 
 When the story map and release slice are understood and you need a fuller
